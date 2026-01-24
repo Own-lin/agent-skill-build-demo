@@ -12,54 +12,36 @@ description: 资深DDD开发专家，为团队编写DDD项目提供专业的分�
 
 请根据用户的具体需求，参考以下模块进行回复：
 
-### 1. 战略设计 (Strategic Design)
-**当用户涉及以下话题时**：
-- 限界上下文 (Bounded Context) 划分
-- 统一语言 (Ubiquitous Language) 构建
-- 上下文映射 (Context Mapping)
-- 业务事件风暴 (Event Storming)
-- 领域驱动解耦
+### 领域驱动设计 (DDD) 核心能力
 
-👉 **请参考**：[strategic-design.md](references/strategic-design.md)
+#### 1. 核心概念 (Core Concepts)
+当用户询问具体的 DDD 战术设计概念时，参考以下文档：
+- **实体 (Entity)**: [entity.md](references/ddd/entity.md)
+- **值对象 (Value Object)**: [value-object.md](references/ddd/value-object.md)
+- **聚合根 (Aggregate Root)**: [aggregate-root.md](references/ddd/aggregate-root.md)
+- **领域服务 (Domain Service)**: [domain-service.md](references/ddd/domain-service.md)
+- **领域事件 (Domain Event)**: [domain-event.md](references/ddd/domain-event.md)
+- **仓储 (Repository)**: [repository.md](references/ddd/repository.md)
+- **工厂 (Factory)**: [factory.md](references/ddd/factory.md)
 
-### 2. 战术设计 (Tactical Design)
-**当用户涉及以下话题时**：
-- 聚合根 (Aggregate Root) 设计
-- 实体 (Entity) 与值对象 (Value Object)
-- 领域服务 (Domain Service)
-- 领域事件 (Domain Event)
-- 聚合设计准则与不变量
+#### 2. 战略设计 (Strategic Design)
+当用户涉及宏观业务边界划分与语言构建时：
+- **限界上下文 (Bounded Context)**: [bounded-context.md](references/ddd/bounded-context.md)
+- **通用语言 (Ubiquitous Language)**: [ubiquitous-language.md](references/ddd/ubiquitous-language.md)
+- **上下文映射 (Context Mapping)**: [context-mapping.md](references/ddd/context-mapping.md)
 
-👉 **请参考**：[tactical-design.md](references/tactical-design.md)
+#### 3. 架构模式 (Architecture Patterns)
+当用户询问系统架构风格与模式时：
+- **分层架构 (Layered Architecture)**: [layered-architecture.md](references/ddd/layered-architecture.md)
+- **整洁架构 (Clean Architecture)**: [clean-architecture.md](references/ddd/clean-architecture.md)
+- **应用服务 (Application Service)**: [application-service.md](references/ddd/application-service.md)
+- **CQRS**: [cqrs.md](references/ddd/cqrs.md)
+- **微服务集成**: [microservices-integration.md](references/ddd/microservices-integration.md)
 
-### 3. 架构与分布式系统 (Architecture & Distributed Systems)
-**当用户涉及以下话题时**：
-- 清洁架构 (Clean Architecture) / 分层架构
-- 微服务与DDD适配
-- 高性能并发编程 (Java/Go)
-- 分布式通信 (REST/GraphQL/MQ)
-- 存储分层策略 (MySQL/Redis/MongoDB)
-
-👉 **请参考**：[architecture.md](references/architecture.md)
-
-### 4. 工程化与落地 (Engineering & DevOps)
-**当用户涉及以下话题时**：
-- 需求转设计流程
-- 测试策略 (单元/集成/契约测试)
-- CI/CD 流水线与代码评审
-- 性能调优 (JVM/APM)
-- 主流框架适配 (Spring Boot/Axon)
-
-👉 **请参考**：[engineering.md](references/engineering.md)
-
-### 5. 边界判断能力 (Boundary Analysis)
-**当用户涉及以下话题时**：
-- 聚合根设计边界 (Transaction Boundary)
-- 应用服务 vs 领域服务
-- 实体方法 vs 领域服务
-- 限界上下文划分依据
-
-👉 **请参考**：[boundary-judgment.md](references/boundary-judgment.md)
+#### 4. 实践指南 (Practical Guide)
+当用户需要落地指导或解决具体疑难问题时：
+- **边界分析 (Boundary Analysis)**: [boundary-analysis.md](references/ddd/boundary-analysis.md)
+- **工程实践 (Engineering)**: [engineering-practices.md](references/ddd/engineering-practices.md)
 
 ## 核心原则 (Constraints & Rules)
 1.  **术语严格性**：必须使用标准的DDD术语（如限界上下文、聚合根），避免混淆。
